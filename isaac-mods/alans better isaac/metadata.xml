@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<metadata>
+    <name>Alan's Better Isaac</name>
+    <directory>alans better isaac</directory>
+    <description>Fixes for the annoying parts of Isaac, with difficulty kept about the same.
+
+Features so far:
+- Boss Reset: once per run, dying in a boss room, Boss Rush or any room with a living boss sends you back outside the door to retry. Restores red, soul, and black hearts from room entry. Vanilla extra lives are always spent first.
+- Enemy Health: every enemy and boss has 1% more health, to pay for the boss retry.
+- Jacob and Esau: tap Drop four times in 0.8 seconds to drop trinkets and pocket items. If one brother falls, he disappears until the next floor and the camera follows the survivor. He returns with red hearts only. They share flight and route free hearts to the weaker twin. Hold Drop to split or pick hearts manually. Hit the same enemy within half a second for 20% more damage for two seconds. The survivor gains 40% damage, 20% fire rate and 0.2 speed until reunion.
+- Item Filter: skips known ineffective character, item and duplicate combinations on random collectible rolls. Keeps partial benefits and shared items another player can use.
+- Heart Drops: hearts no active character can use reroll into a penny, key, bomb or usable half soul heart.
+- Better RNG: escalating help during dry spells for supplies, empty clears, soul hearts, tinted rocks, optional rooms, paid attempts and selected tear effects. Keeps natural wins.
+- Blessings: floor-based Angel Room bonuses carry forward until the next Angel or Devil Room appears, even if you skip the door.
+- Lilith: Cambion Conception takes 10 hits instead of 15, and item pools are 5% more likely to give a familiar.
+- Isaac's Heart: hugs your back as you move and fires a 16-tear ring on a charged release.</description>
+    <version>1.3</version>
+    <visibility>Private</visibility>
+    <tag id="Lua"/>
+</metadata>
